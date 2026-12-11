@@ -163,8 +163,8 @@ No GPU, PyTorch, Docker or external services are needed. Storage is local SQLite
 **1. Install**
 
 ```bash
-git clone https://github.com/Adnan-Safdari/Zero-Hour.git
-cd Zero-Hour
+git clone https://github.com/Adnan-Safdari/zero-hour-samg.git
+cd zero-hour-samg
 
 python3 -m venv .venv
 source .venv/bin/activate            # Windows: .venv\Scripts\activate
@@ -273,7 +273,7 @@ python scripts/export_compare_replays.py           # regenerate the SAMG-vs-base
 ## Project Structure
 
 ```
-Zero-Hour/
+zero-hour-samg/
 ├── src/samg/
 │   ├── domain/         Shared typed contracts: missions, graphs, events, canonical signing bytes
 │   ├── context/        ctx-v1 context features
